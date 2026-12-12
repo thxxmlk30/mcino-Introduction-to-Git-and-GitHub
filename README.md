@@ -9,13 +9,13 @@ Run `bash simple-interest.sh`, then enter the principal, annual interest rate (a
 ## Repository files
 
 - `LICENSE`: Apache License 2.0
-- `CODE_OF_CONDUCT`: community participation guidelines
+- `CODE_OF_CONDUCT` and `CODE_OF_CONDUCT.md`: community participation guidelines
 - `CONTRIBUTING.md`: contribution guidance
 - `simple-interest.sh`: interactive simple-interest calculator
 - `merge_branches`: recorded checkout and merge output
 - `github-branches`: recorded branch names and status
 - `forked-repo`: verified upstream fork API response
-- `bug-fix-revert`: instructions pending creation of an upstream pull request
+- `bug-fix-revert`: verified pull request API response
 
 ## License
 
