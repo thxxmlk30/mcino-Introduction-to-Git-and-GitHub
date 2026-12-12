@@ -1,9 +1,11 @@
 $ git branch -avv
-  bug-fix-typo                082576e [origin/bug-fix-typo] Fix typo in README
-* main                        926acab [origin/main] Match required contribution statement exactly
-  remotes/origin/HEAD         -> origin/main
-  remotes/origin/bug-fix-typo 082576e Fix typo in README
-  remotes/origin/main         926acab Match required contribution statement exactly
+* bug-fix-revert                fec4c0d [origin/bug-fix-revert] Add required English contribution statement
+  bug-fix-typo                  082576e [origin/bug-fix-typo] Fix typo in README
+  main                          fec4c0d [origin/main] Add required English contribution statement
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert fec4c0d Add required English contribution statement
+  remotes/origin/bug-fix-typo   082576e Fix typo in README
+  remotes/origin/main           fec4c0d Add required English contribution statement
 
 $ git status --short --branch
-## main...origin/main
+## bug-fix-revert...origin/bug-fix-revert
