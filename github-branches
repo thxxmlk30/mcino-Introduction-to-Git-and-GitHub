@@ -1,0 +1,9 @@
+$ git branch -avv
+  bug-fix-typo                082576e [origin/bug-fix-typo] Fix typo in README
+* main                        082576e [origin/main] Fix typo in README
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 082576e Fix typo in README
+  remotes/origin/main         082576e Fix typo in README
+
+$ git status --short --branch
+## main...origin/main
