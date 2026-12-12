@@ -6,6 +6,8 @@ This repository contains the project documentation and a Bash program for calcul
 
 Run `bash simple-interest.sh`, then enter the principal, annual interest rate (as a percentage), and duration in years. The calculator reports the simple interest using `I = P × R × T / 100`.
 
+This sentnce is used to demonstrate correcting a typo on the `bug-fix-typo` branch.
+
 ## Repository files
 
 - `LICENSE`: Apache License 2.0
