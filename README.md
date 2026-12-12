@@ -14,7 +14,8 @@ Run `bash simple-interest.sh`, then enter the principal, annual interest rate (a
 - `simple-interest.sh`: interactive simple-interest calculator
 - `merge_branches`: recorded checkout and merge output
 - `github-branches`: recorded branch names and status
-- `forked-repo` and `bug-fix-revert`: instructions for the upstream-fork tasks that still need to be completed
+- `forked-repo`: verified upstream fork API response
+- `bug-fix-revert`: instructions pending creation of an upstream pull request
 
 ## License
 

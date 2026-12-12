@@ -1,11 +1,6 @@
-# Fork confirmation — pending
-
-No fork of `ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub` has been created in this session, so this file contains no fork-success output.
-
-After creating the fork on GitHub, replace `<FORK_NAME>` below with its repository name, run the command, and paste the actual terminal output here:
-
-```bash
-curl -sS -H 'Accept: application/vnd.github+json' \
-  'https://api.github.com/repos/thxxmlk30/<FORK_NAME>' \
-  | jq '{full_name, fork, parent: .parent.full_name}'
-```
+$ curl -sS -H 'Accept: application/vnd.github+json' 'https://api.github.com/repos/thxxmlk30/mcino-Introduction-to-Git-and-GitHub-fork' | jq '{full_name, fork, parent: .parent.full_name}'
+{
+  "full_name": "thxxmlk30/mcino-Introduction-to-Git-and-GitHub-fork",
+  "fork": true,
+  "parent": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+}
